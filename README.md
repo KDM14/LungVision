@@ -11,9 +11,8 @@ The project compares three approaches: **Random Forest (baseline), Custom CNN (f
 - **Preprocessing**:
   - Converted CT scan images to grayscale  
   - Resized images to fixed size (64×64 for RF, 128×128 for CNN/ResNet)  
-  - Normalized pixel values to range [0, 1]  
-
----
+  - Normalized pixel values to range [0, 1]
+  - data augumentation
 
 ## 🧠 Models Implemented
 1. **Random Forest (Scikit-learn)**  

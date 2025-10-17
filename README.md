@@ -6,7 +6,7 @@ The project compares three approaches: **Random Forest (baseline), Custom CNN (f
 
 ---
 
-## 📂 Dataset
+## 📂 Dataset used
 - **Dataset**: [IQ-OTHNCCD Lung Cancer Dataset](https://www.kaggle.com/datasets/adityamahimkar/iqothnccd-lung-cancer-dataset)  
 - **Preprocessing**:
   - Converted CT scan images to grayscale  

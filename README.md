@@ -14,7 +14,7 @@ The project compares three approaches: **Random Forest (baseline), Custom CNN (f
   - Normalized pixel values to range [0, 1]
   - data augumentation
 
-## 🧠 Models Implemented
+## 🧠 Models Implemented here
 1. **Random Forest (Scikit-learn)**  
    - Baseline on flattened pixel features  
    - Fast training but limited accuracy  
